@@ -1066,8 +1066,7 @@ E um mistério criptográfico de mais de duas décadas que, no fim, começou com
 
 **a hora marcada pelo relógio de um computador em 1997.**
 
-![IMG-20250722-WA0010.jpg](De%20um%20timestamp%20%C3%A0%20curva%20P-256%20reproduzindo%20um%20mist/7d12c3ef-1d0d-4c45-8cf9-96c904b1cb21.png)
 
 Escrito por:  
 
-Rafael Santos
+Rafael Penna
