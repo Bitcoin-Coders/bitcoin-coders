@@ -1,4 +1,4 @@
-# De um timestamp à curva P-256: reproduzindo um mistério criptográfico de décadas e sua relação com o Bitcoin
+# Do timestamp à curva P-256: reproduzindo um mistério criptográfico e sua relação com o Bitcoin
 
 Durante décadas, uma sequência aparentemente aleatória acompanhou uma das curvas elípticas mais utilizadas do mundo:
 
