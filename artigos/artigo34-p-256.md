@@ -878,7 +878,7 @@ Depois de reconstruído o estado de 48 bits, o LCG podia ser executado ao contr�
 
 E esses estados levaram aos timestamps.
 
-As cinco curvas primas do NIST investigadas — P-192, P-224, P-256, P-384 e P-521 — seguiram o mesmo padrão.
+As cinco curvas primas do NIST investigadas, P-192, P-224, P-256, P-384 e P-521, seguiram o mesmo padrão.
 
 Os timestamps encontrados foram:
 
