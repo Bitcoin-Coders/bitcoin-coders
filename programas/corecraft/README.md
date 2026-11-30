@@ -4,7 +4,6 @@
 
 ![Status](https://img.shields.io/badge/Status-Encerrado-64748b)
 ![Edicao](https://img.shields.io/badge/Edicao-2026-orange)
-![Projetos](https://img.shields.io/badge/Projetos_inscritos-27-blue)
 
 [← Todos os programas](../README.md) · [Site oficial](https://bitcoincoders.org/programas)
 
@@ -22,7 +21,7 @@ Os participantes exploraram a configuração e operação de nodes, transações
 | Duração | 3 semanas |
 | Formato | Online |
 | Turmas | A e B |
-| Projetos inscritos | 27 |
+| Metodologia | Aulas, mentorias e hackathon |
 
 ### Objetivos
 
@@ -40,7 +39,7 @@ Os participantes exploraram a configuração e operação de nodes, transações
 
 **Desenvolvedor:** Lyon Christopher
 
-Interface web que reúne recursos de experimentação e monitoramento do Bitcoin Core em diferentes redes, incluindo mainnet, signet e regtest.
+Laboratório interativo para exploração e operação do Bitcoin Core em diferentes redes, incluindo mainnet, signet e regtest, reunindo ferramentas de estudo e experimentação em uma interface web.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ver_projeto-181717?logo=github)](https://github.com/lyonpamplona/btc)
 
@@ -48,7 +47,7 @@ Interface web que reúne recursos de experimentação e monitoramento do Bitcoin
 
 **Desenvolvedor:** Gustavo Schaedler
 
-Ambiente educacional baseado em um node Bitcoin Core, com ferramentas de exploração da rede, faucet em signet e experimentos relacionados a carteiras e transações.
+Plataforma educacional baseada em um node Bitcoin Core executado em Raspberry Pi, reunindo faucet, explorador de mempool, laboratórios de carteiras e assinaturas, documentação e terminal interativo.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ver_projeto-181717?logo=github)](https://github.com/gustavoschaedler/bitcoin-core-study-platform)
 
@@ -56,44 +55,38 @@ Ambiente educacional baseado em um node Bitcoin Core, com ferramentas de explora
 
 ## 💻 Projetos dos participantes
 
-Repositórios dos demais projetos desenvolvidos durante o programa, organizados em ordem alfabética.
+Conheça os projetos desenvolvidos durante o CoreCraft, organizados por turma.
 
-| Projeto / Repositório | Desenvolvedor | Código-fonte |
-| --- | --- | --- |
-| Alfred Wallet | [@CUSTcoding](https://github.com/CUSTcoding) | [Repositório](https://github.com/CUSTcoding/alfred-wallet) |
-| Bitcoin Nodes Manager | [@cesilvaa](https://github.com/cesilvaa) | [Repositório](https://github.com/cesilvaa/bitcoin-nodes-manager) |
-| BitcoinPlay | [@Brendovisk](https://github.com/Brendovisk) | [Repositório](https://github.com/Brendovisk/bitcoinplay) |
-| Bitix | [@nicholasboari](https://github.com/nicholasboari) | [Repositório](https://github.com/nicholasboari/Bitix) |
-| BlockVigil | [@lucasacioly](https://github.com/lucasacioly) | [Repositório](https://github.com/lucasacioly/BlockVigil) |
-| BtcAnalysis | [@gabriel1003](https://github.com/gabriel1003) | [Repositório](https://github.com/gabriel1003/BtcAnalysis) |
-| Dust Buster | [@dbs237x](https://github.com/dbs237x) | [Repositório](https://github.com/dbs237x/dust-buster) |
-| Estimador Dinâmico | [@ronaldo-trindade](https://github.com/ronaldo-trindade) | [Repositório](https://github.com/ronaldo-trindade/Estimador_Dinamico) |
-| Hackathon Bitcoin | [@filipebteixeira98](https://github.com/filipebteixeira98) | [Repositório](https://github.com/filipebteixeira98/hackathon-bitcoin) |
-| Hackathon Bitcoin Coders | [@justdoapps](https://github.com/justdoapps) | [Repositório](https://github.com/justdoapps/bitcoincoders-hackathon) |
-| Hackathon CoreCraft | [@edilsoneasj](https://github.com/edilsoneasj) | [Repositório](https://github.com/edilsoneasj/hackathonCoreCraft) |
-| Hackathon CoreCraft | [@neuromancer-zero](https://github.com/neuromancer-zero) | [Repositório](https://github.com/neuromancer-zero/hackathon-corecraft) |
-| MIM Dashboard | [@diogofelixti](https://github.com/diogofelixti) | [Repositório](https://github.com/diogofelixti/mim-dashboard) |
-| NodeScope | [@btcneves](https://github.com/btcneves) | [Repositório](https://github.com/btcneves/NodeScope) |
-| PENUMBRA | [@MrAiKen007](https://github.com/MrAiKen007) | [Repositório](https://github.com/MrAiKen007/PENUMBRA) |
-| Sorteio Blockchain | [@natanaelphp](https://github.com/natanaelphp) | [Repositório](https://github.com/natanaelphp/sorteio-blockchain) |
-| UTXO Privacy Analyzer | [@PedroArnaldo](https://github.com/PedroArnaldo) | [Repositório](https://github.com/PedroArnaldo/UTXO-Privacy-Analyzer) |
-| V-Raptor | [@thomasdev5832](https://github.com/thomasdev5832) | [Repositório](https://github.com/thomasdev5832/v-raptor) |
-| Van079 | [@me50](https://github.com/me50) | [Repositório](https://github.com/me50/Van079) |
-| ZeroConf | [@weltinho](https://github.com/weltinho) | [Repositório](https://github.com/weltinho/zeroconf) |
+As descrições sintetizam as propostas dos projetos, que foram desenvolvidos em diferentes estágios de maturidade durante o programa.
 
-<!-- Adicionar novos projetos à tabela acima, em ordem alfabética. -->
+### Turma A
 
-### Outros participantes
+| Projeto | Desenvolvedor | Proposta | GitHub |
+| --- | --- | --- | --- |
+| 🏆 CoreCraft Labs multiNode | Lyon Christopher | Laboratório interativo para operação de múltiplos nodes Bitcoin. | [Código](https://github.com/lyonpamplona/btc) |
+| Alfred Wallet | Custodio Titosse | Carteira Bitcoin com foco em privacidade e autocustódia. | [Código](https://github.com/CUSTcoding/alfred-wallet) |
+| brBitNode | Iago Siqueira Silva | Monitoramento de transações, taxas e endereços Bitcoin. | [Código](https://github.com/justdoapps/bitcoincoders-hackathon) |
+| Estimador de Taxas Dinâmico | Ronaldo Silva Trindade | Monitoramento da mempool, estimativa de taxas e alertas de confirmação. | [Código](https://github.com/ronaldo-trindade/Estimador_Dinamico) |
+| PENUMBRA | Jorge Paim | Análise de privacidade de carteiras e controle de UTXOs. | [Código](https://github.com/MrAiKen007/PENUMBRA) |
+| Sorteio Blockchain | Antonio Natanael Machado Colacino | Sistema de sorteios baseado em hashes de blocos Bitcoin. | [Código](https://github.com/natanaelphp/sorteio-blockchain) |
+| Trocasatos | Eronys Robson Feitosa dos Santos | Marketplace P2P com sistema de reputação e pagamentos em Bitcoin. | [Perfil](https://github.com/eronys) |
 
-Perfis dos participantes cujos links específicos dos projetos ainda não foram catalogados nesta página.
+<!-- Adicionar novos projetos da Turma A nesta tabela. -->
 
-| Participante | GitHub |
-| --- | --- |
-| eronys | [@eronys](https://github.com/eronys) |
-| luisrsch | [@luisrsch](https://github.com/luisrsch) |
-| rxsantos | [@rxsantos](https://github.com/rxsantos) |
-| shina369 | [@shina369](https://github.com/shina369) |
-| viktor1v9 | [@viktor1v9](https://github.com/viktor1v9) |
+### Turma B
+
+| Projeto | Desenvolvedor | Proposta | GitHub |
+| --- | --- | --- | --- |
+| 🏆 Signet Core Study Platform | Gustavo Schaedler | Plataforma educacional para experimentação com Bitcoin Core. | [Código](https://github.com/gustavoschaedler/bitcoin-core-study-platform) |
+| Bitcoin Play | Brendon Franco de Oliveira | Laboratórios interativos para aprendizado prático de Bitcoin. | [Código](https://github.com/Brendovisk/bitcoinplay) |
+| Bitix | Nicholas Boari | Gateway de pagamentos integrado a Bitcoin e Pix. | [Código](https://github.com/nicholasboari/Bitix) |
+| Dust Buster | Douglas Braatz de Souza | Análise de UTXOs e apoio à decisão de consolidação de fundos. | [Código](https://github.com/dbs237x/dust-buster) |
+| MIM-Dashboard | Diogo Felix | Dashboard para gerenciamento e monitoramento de nodes Bitcoin Core. | [Código](https://github.com/diogofelixti/mim-dashboard) |
+| NodeScope | Pedro Luiz da Silva Neves | Plataforma de observabilidade e análise de eventos do Bitcoin Core. | [Código](https://github.com/btcneves/NodeScope) |
+| V-RAPTOR | Gabriel Thome | Central de gerenciamento de nodes, mineração, carteiras e transações. | [Código](https://github.com/thomasdev5832/v-raptor) |
+| ZeroConf Prop | Welton Aristides Silva | Integração de transações não confirmadas com serviços de pagamento e swaps. | [Código](https://github.com/weltinho/zeroconf) |
+
+<!-- Adicionar novos projetos da Turma B nesta tabela. -->
 
 ---
 
@@ -123,7 +116,7 @@ Materiais técnicos e exemplos de código utilizados durante as aulas e mentoria
 
 Os projetos são mantidos por seus respectivos desenvolvedores. Consulte os repositórios originais para conhecer suas funcionalidades, instruções de execução e licenças.
 
-Esta página é um registro da produção técnica dos participantes e poderá receber novos projetos e atualizações.
+Este portfólio registra a produção técnica dos participantes do CoreCraft e poderá receber novos projetos e atualizações.
 
 ---
 
