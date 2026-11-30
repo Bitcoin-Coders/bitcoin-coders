@@ -1,77 +1,50 @@
 # 🧪 Programas — Bitcoin Coders
 
-> Imersões práticas para **operar, construir e integrar** soluções reais sobre o Bitcoin.
+> Aprenda, construa e contribua para o ecossistema Bitcoin.
+
+Os programas do Bitcoin Coders são formações intensivas que conectam conhecimento técnico, experimentação prática e desenvolvimento de aplicações para o ecossistema Bitcoin.
+
+As formações combinam aulas, mentorias, exercícios e hackathons, com foco no aprendizado aplicado e na construção de projetos reais.
 
 ---
 
-## 🧠 Visão Geral
+## 🎓 Programas realizados
 
-Os **Programas do Bitcoin Coders** são experiências intensivas e orientadas à prática.
-
-Diferente dos cursos (conteúdo modular), os programas têm como foco:
-
-* integração de múltiplos conceitos
-* operação real de nodes Bitcoin
-* construção de aplicações funcionais
-* aprendizado por meio de **projetos, mentorias e desafios técnicos**
-
-Cada programa possui **início e fim definidos**, com entregáveis claros e um projeto final.
+| Programa | Edição | Duração | Status |
+| --- | --- | --- | --- |
+| [CoreCraft](./corecraft) | 2026 | 3 semanas | Encerrado |
+| [Bitcoin Vibe Builder](./bitcoin-vibe-builder) | 2026 | 3 semanas | Encerrado |
 
 ---
 
-## 🧱 Estrutura dos Programas
+## ⚙️ CoreCraft
 
-Os programas seguem um formato padrão:
+**Domine o Bitcoin Core na prática.**
 
-* **Duração:** curta (tipicamente 3 semanas)
-* **Formato:** 100% online
-* **Metodologia:** aprender fazendo
-* **Base técnica:** Bitcoin Core, bitcoin-cli e RPC
+Formação dedicada à operação do Bitcoin Core e ao desenvolvimento de aplicações conectadas diretamente a um node Bitcoin, utilizando RPC e ZMQ.
 
-### 📆 Estrutura típica
-
-* **Semana 1 — Fundamentos**
-  Aulas gravadas sobre os conteúdos específicos.
-
-* **Semana 2 — Mentoria**
-  Mentoria online para os participantes.
-
-* **Semana 3 — Projeto Final e Hackathon**
-  Consolidação do projeto, desafios técnicos e apresentação final.
+**[Explore o programa, os materiais e os projetos dos participantes →](./corecraft)**
 
 ---
 
-## ⚙️ [CoreCraft — Domine o Bitcoin Core na Prática](https://bitcoincoders.org/#programas)
+## 🤖 Bitcoin Vibe Builder
 
-**Status:** em breve
+**Construa no ecossistema Bitcoin utilizando IA.**
 
-[**Link para se inscrever**](https://bitcoincoders.org/#programas)
+Formação voltada à criação de produtos, ferramentas e aplicações Bitcoin, utilizando inteligência artificial como acelerador do desenvolvimento de software.
 
-**Descrição:**
-Uma imersão prática para dominar o Bitcoin Core de ponta a ponta, da linha de comando à integração programática, culminando na construção de uma aplicação que interage diretamente com um node Bitcoin.
-
-**Objetivos:**
-
-* Operar o Bitcoin Core com segurança e autonomia
-* Entender RPCs, políticas do node e fluxo de dados
-* Construir uma aplicação que consome dados do node Bitcoin
-* Ganhar fluência real em bitcoin-cli e automação
-
-**Formato:**
-
-* Duração: **3 semanas**
-* Teoria + projetos práticos
-* Aulas gravadas
-* Mentorias ao vivo (online)
-* Hackathon final
-* 100% online e gratuito
+**[Explore o programa e os projetos dos participantes →](./bitcoin-vibe-builder)**
 
 ---
 
-## 🔜 Programas em Desenvolvimento
+## 💻 Da formação ao código
 
-Novos programas especializados estão sendo planejados.
+Os projetos desenvolvidos durante os programas fazem parte da produção técnica da comunidade Bitcoin Coders.
+
+Explore os repositórios, conheça seus desenvolvedores, estude as implementações e acompanhe a evolução dos projetos.
 
 ---
 
-© 2025 Bitcoin Coders — programas práticos, aprendizado aplicado.
+**Build. Verify. Contribute.**
+
+[Bitcoin Coders](https://bitcoincoders.org) · [Todos os programas](https://bitcoincoders.org/programas)
