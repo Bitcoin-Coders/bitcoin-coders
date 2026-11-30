@@ -65,7 +65,6 @@ As descrições sintetizam as propostas dos projetos, que foram desenvolvidos em
 | --- | --- | --- | --- |
 | 🏆 CoreCraft Labs multiNode | Lyon Christopher | Laboratório interativo para operação de múltiplos nodes Bitcoin. | [Código](https://github.com/lyonpamplona/btc) |
 | Alfred Wallet | Custodio Titosse | Carteira Bitcoin com foco em privacidade e autocustódia. | [Código](https://github.com/CUSTcoding/alfred-wallet) |
-| brBitNode | Iago Siqueira Silva | Monitoramento de transações, taxas e endereços Bitcoin. | [Código](https://github.com/justdoapps/bitcoincoders-hackathon) |
 | Estimador de Taxas Dinâmico | Ronaldo Silva Trindade | Monitoramento da mempool, estimativa de taxas e alertas de confirmação. | [Código](https://github.com/ronaldo-trindade/Estimador_Dinamico) |
 | PENUMBRA | Jorge Paim | Análise de privacidade de carteiras e controle de UTXOs. | [Código](https://github.com/MrAiKen007/PENUMBRA) |
 | Sorteio Blockchain | Antonio Natanael Machado Colacino | Sistema de sorteios baseado em hashes de blocos Bitcoin. | [Código](https://github.com/natanaelphp/sorteio-blockchain) |
@@ -78,12 +77,10 @@ As descrições sintetizam as propostas dos projetos, que foram desenvolvidos em
 | Projeto | Desenvolvedor | Proposta | GitHub |
 | --- | --- | --- | --- |
 | 🏆 Signet Core Study Platform | Gustavo Schaedler | Plataforma educacional para experimentação com Bitcoin Core. | [Código](https://github.com/gustavoschaedler/bitcoin-core-study-platform) |
-| Bitcoin Play | Brendon Franco de Oliveira | Laboratórios interativos para aprendizado prático de Bitcoin. | [Código](https://github.com/Brendovisk/bitcoinplay) |
 | Bitix | Nicholas Boari | Gateway de pagamentos integrado a Bitcoin e Pix. | [Código](https://github.com/nicholasboari/Bitix) |
 | Dust Buster | Douglas Braatz de Souza | Análise de UTXOs e apoio à decisão de consolidação de fundos. | [Código](https://github.com/dbs237x/dust-buster) |
 | MIM-Dashboard | Diogo Felix | Dashboard para gerenciamento e monitoramento de nodes Bitcoin Core. | [Código](https://github.com/diogofelixti/mim-dashboard) |
 | NodeScope | Pedro Luiz da Silva Neves | Plataforma de observabilidade e análise de eventos do Bitcoin Core. | [Código](https://github.com/btcneves/NodeScope) |
-| V-RAPTOR | Gabriel Thome | Central de gerenciamento de nodes, mineração, carteiras e transações. | [Código](https://github.com/thomasdev5832/v-raptor) |
 | ZeroConf Prop | Welton Aristides Silva | Integração de transações não confirmadas com serviços de pagamento e swaps. | [Código](https://github.com/weltinho/zeroconf) |
 
 <!-- Adicionar novos projetos da Turma B nesta tabela. -->
