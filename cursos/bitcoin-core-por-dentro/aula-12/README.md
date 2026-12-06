@@ -15,3 +15,4 @@ Explore as regras usadas pelo Bitcoin Core para propagar transações e proteger
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/regras-de-relay-e-protecoes-de-rede)
+- [Artigo da aula](./artigo.md)

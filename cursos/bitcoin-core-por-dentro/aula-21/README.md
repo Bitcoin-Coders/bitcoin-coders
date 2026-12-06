@@ -15,3 +15,4 @@ Entenda como requisições JSON-RPC chegam ao Bitcoin Core, são autenticadas, r
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/arquitetura-rpc-no-bitcoin-core)
+- [Artigo da aula](./artigo.md)

@@ -15,3 +15,4 @@ Veja como fuzzing e sanitizers ajudam a revelar comportamentos inesperados, erro
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/fuzzing-sanitizers-seguranca-preventiva)
+- [Artigo da aula](./artigo.md)

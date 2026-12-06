@@ -15,3 +15,4 @@ Veja como SegWit, witness programs e Taproot se integram à Script Engine e modi
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/segwit-witness-e-taproot-na-script-engine)
+- [Artigo da aula](./artigo.md)

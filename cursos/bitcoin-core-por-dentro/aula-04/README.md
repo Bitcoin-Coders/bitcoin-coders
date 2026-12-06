@@ -15,3 +15,4 @@ Entenda como o Bitcoin Core armazena, organiza e seleciona endereços para const
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/gerenciamento-de-peers-addrman)
+- [Artigo da aula](./artigo.md)

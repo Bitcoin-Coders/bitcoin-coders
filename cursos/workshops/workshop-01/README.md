@@ -16,5 +16,4 @@ Fundamentos técnicos de carteiras, chaves, endereços, descriptors e modelo UTX
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/aulas-ao-vivo-bitcoin-coders/dominando-as-carteiras-no-bitcoin-core)
-- [Slides — fonte original](https://cdn.prod.website-files.com/617805bea94b661a03def947/68dd99e700076eb3026f6b16_Dominando%20as%20Carteiras%20no%20Bitcoin%20Core_%20Da%20Teoria%20a%CC%80%20Pra%CC%81tica%20na%20Signet.pdf)
-- [PDF da aula](./slides.pdf)
+- [Slides da aula (PDF)](./slides.pdf)

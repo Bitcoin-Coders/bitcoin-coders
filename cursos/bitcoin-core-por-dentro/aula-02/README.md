@@ -15,3 +15,4 @@ Acompanhe as principais etapas executadas desde a abertura do Bitcoin Core até 
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/ciclo-de-inicializacao)
+- [Artigo da aula](./artigo.md)

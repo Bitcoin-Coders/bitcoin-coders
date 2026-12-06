@@ -15,3 +15,4 @@ Conheça a organização dos testes do Bitcoin Core e como diferentes camadas ve
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/arquitetura-de-testes-no-bitcoin-core)
+- [Artigo da aula](./artigo.md)

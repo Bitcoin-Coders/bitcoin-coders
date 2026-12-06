@@ -17,8 +17,7 @@ Uma comparação prática entre Lightning e Liquid, mostrando como pagamentos, c
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/aulas-ao-vivo-bitcoin-coders/lightning-e-liquid-na-pratica-o-que-muda-fora-da-camada-base)
-- [Slides — fonte original](https://drive.google.com/file/d/18nr7ao-ZEAXPvfyxlOa4RzzZUZq8NJ5Z/view?usp=sharing)
-- [PDF da aula](./slides.pdf)
+- [Slides da aula (PDF)](./slides.pdf)
 
 
 ## Laboratório prático

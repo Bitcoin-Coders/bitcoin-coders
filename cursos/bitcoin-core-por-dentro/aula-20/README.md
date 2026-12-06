@@ -15,3 +15,4 @@ Veja como o Bitcoin Core seleciona moedas e usa PSBTs para coordenar a construç
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/psbt-e-coin-selection)
+- [Artigo da aula](./artigo.md)

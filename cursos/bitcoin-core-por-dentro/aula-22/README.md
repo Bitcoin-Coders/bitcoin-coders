@@ -15,3 +15,4 @@ Compare as interfaces REST e ZMQ e veja como aplicações externas consultam dad
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/rest-e-zmq-no-bitcoin-core)
+- [Artigo da aula](./artigo.md)

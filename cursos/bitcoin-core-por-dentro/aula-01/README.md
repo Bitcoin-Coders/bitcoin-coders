@@ -15,3 +15,4 @@ Prepare o ambiente, compile o Bitcoin Core a partir do código-fonte e entenda o
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/build-do-bitcoin-core)
+- [Artigo da aula](./artigo.md)

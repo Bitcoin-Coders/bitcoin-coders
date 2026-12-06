@@ -15,3 +15,4 @@ Veja como RBF, CPFP e as relações ancestor/descendant influenciam substituiç�
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/rbf-cpfp-grafo-ancestor-descendant)
+- [Artigo da aula](./artigo.md)

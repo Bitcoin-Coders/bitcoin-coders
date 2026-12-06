@@ -15,3 +15,4 @@ Acompanhe a organização do UTXO Set entre LevelDB, CoinsView e as camadas de c
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/leveldb-coinsview-cache-utxo-set)
+- [Artigo da aula](./artigo.md)

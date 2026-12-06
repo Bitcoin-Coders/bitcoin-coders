@@ -15,3 +15,4 @@ Explore a arquitetura dos índices opcionais do Bitcoin Core e como eles acompan
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/indexes-no-bitcoin-core)
+- [Artigo da aula](./artigo.md)

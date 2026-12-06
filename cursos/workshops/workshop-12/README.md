@@ -16,7 +16,6 @@ Uma visão prática sobre o funcionamento das mining pools, da coordenação do 
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/aulas-ao-vivo-bitcoin-coders/como-pools-de-mineracao-funcionam)
-- [Slides — fonte original](https://drive.google.com/file/d/1SQkLA6Wi8UCTpwcAPzgxRsfum18bRKLf/view?usp=sharing)
 
 
 - [Slides (PDF)](slides.pdf)

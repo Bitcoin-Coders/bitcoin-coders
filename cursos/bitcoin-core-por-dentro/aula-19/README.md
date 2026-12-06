@@ -15,3 +15,4 @@ Conheça a arquitetura da wallet do Bitcoin Core, incluindo derivação HD, gere
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/arquitetura-wallet-bitcoin-core-hd-keys-db)
+- [Artigo da aula](./artigo.md)

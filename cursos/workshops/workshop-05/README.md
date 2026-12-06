@@ -18,5 +18,4 @@ Blocos, mineração, rede P2P, chainstate e validação interna de um node Bitco
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/aulas-ao-vivo-bitcoin-coders/nucleo-do-bitcoin)
-- Slides: material ainda não localizado.
 - [miner_regtest.py](../../../assets/miner_regtest.py)

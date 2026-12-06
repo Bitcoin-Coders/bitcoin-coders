@@ -15,3 +15,4 @@ Entenda onde vivem as regras de consenso no Bitcoin Core e como elas delimitam o
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/regras-de-consenso-no-bitcoin-core)
+- [Artigo da aula](./artigo.md)

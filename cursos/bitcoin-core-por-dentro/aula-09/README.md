@@ -15,3 +15,4 @@ Examine a máquina de execução do Script no Bitcoin Core, com foco na pilha, n
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/maquina-de-execucao-do-script)
+- [Artigo da aula](./artigo.md)

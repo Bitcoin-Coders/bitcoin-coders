@@ -15,3 +15,4 @@ Aprofunde-se no txindex e na estrutura usada para construir indexadores customiz
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/txindex-e-indexers-customizados)
+- [Artigo da aula](./artigo.md)

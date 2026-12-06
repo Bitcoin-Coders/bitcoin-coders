@@ -20,5 +20,4 @@ Pagamentos privados com identificadores reutilizáveis e endereços Taproot úni
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/aulas-ao-vivo-bitcoin-coders/silent-payments-bip352)
-- [Slides — fonte original](https://cdn.prod.website-files.com/617805bea94b661a03def947/6a457a4fcb7052fcc27120c7_Silent%20Payments_%20entendendo%20a%20BIP352.pdf)
-- [PDF da aula](./slides.pdf)
+- [Slides da aula (PDF)](./slides.pdf)

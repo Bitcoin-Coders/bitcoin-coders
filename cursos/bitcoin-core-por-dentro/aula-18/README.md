@@ -15,3 +15,4 @@ Explore a construção da árvore de Merkle e as verificações estruturais real
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/arvores-de-merkle-validacao-estrutural)
+- [Artigo da aula](./artigo.md)

@@ -17,5 +17,4 @@ Experimento prático sobre sinalização, regras de consenso e formação de for
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/aulas-ao-vivo-bitcoin-coders/bip-110-na-pratica-construindo-um-fork-do-bitcoin)
-- [Slides — fonte original](https://drive.google.com/file/d/1esxNfiHWbjTcC737xG9BMliiiUGmXHZd/view?usp=sharing)
-- [PDF da aula](./slides.pdf)
+- [Slides da aula (PDF)](./slides.pdf)

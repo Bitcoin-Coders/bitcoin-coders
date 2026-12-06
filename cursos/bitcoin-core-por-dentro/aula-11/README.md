@@ -15,3 +15,4 @@ Diferencie regras de consenso das políticas locais usadas pelo Bitcoin Core par
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/consensus-vs-policy)
+- [Artigo da aula](./artigo.md)

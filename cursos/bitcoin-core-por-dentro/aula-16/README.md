@@ -15,3 +15,4 @@ Entenda como o Bitcoin Core seleciona e ativa a melhor cadeia, lida com reorgani
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/reorgs-activation-initial-block-download)
+- [Artigo da aula](./artigo.md)

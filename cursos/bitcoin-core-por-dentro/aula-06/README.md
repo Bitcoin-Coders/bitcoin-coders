@@ -15,3 +15,4 @@ Acompanhe o caminho percorrido por uma mensagem P2P, dos bytes recebidos até o 
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/pipeline-de-mensagens)
+- [Artigo da aula](./artigo.md)

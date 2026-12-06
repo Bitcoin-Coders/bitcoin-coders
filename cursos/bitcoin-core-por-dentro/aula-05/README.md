@@ -15,3 +15,4 @@ Veja como dois nodes estabelecem uma sessão válida, negociam capacidades e con
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/handshake-version-verack)
+- [Artigo da aula](./artigo.md)

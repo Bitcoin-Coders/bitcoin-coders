@@ -15,3 +15,4 @@ Examine as estruturas CBlock e CTransaction e veja como blocos e transações s�
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/estruturas-internas-cblock-ctransaction)
+- [Artigo da aula](./artigo.md)

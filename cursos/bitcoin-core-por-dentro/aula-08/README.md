@@ -15,3 +15,4 @@ Percorra o fluxo central de validation.cpp para entender como o Bitcoin Core che
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/validation-cpp-check-accept-activate)
+- [Artigo da aula](./artigo.md)

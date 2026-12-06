@@ -15,3 +15,4 @@ Explore os componentes responsáveis por conexões, peers e circulação de mens
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/arquitetura-da-camada-p2p)
+- [Artigo da aula](./artigo.md)

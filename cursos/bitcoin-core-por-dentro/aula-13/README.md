@@ -15,3 +15,4 @@ Entenda como o Bitcoin Core organiza transações não confirmadas, seus índice
 ## Materiais
 
 - [Assistir ao vídeo no site](https://bitcoincoders.org/curso/bitcoin-core-por-dentro/estrutura-interna-do-mempool)
+- [Artigo da aula](./artigo.md)
