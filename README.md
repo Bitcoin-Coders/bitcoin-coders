@@ -70,4 +70,4 @@ O objetivo é fortalecer a formação técnica de desenvolvedores e contribuir p
 
 ---
 
-© 2025 Bitcoin Coders — código aberto, aprendizado livre.
+© 2026 Bitcoin Coders — código aberto, aprendizado livre.

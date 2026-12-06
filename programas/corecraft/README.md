@@ -33,6 +33,26 @@ Os participantes exploraram a configuração e operação de nodes, transações
 
 ---
 
+## Acervo de aulas e mentorias
+
+- [Semana 1 - Aula 1 — Rodar um Node Bitcoin](Semana%201%20-%20Aula%201/)
+- [Semana 1 - Aula 2 — O Bitcoin Core como State Machine e API de Projeções](Semana%201%20-%20Aula%202/)
+- [Semana 1 - Aula 3 — Mempool, políticas e comportamento do node](Semana%201%20-%20Aula%203/)
+- [Semana 1 - Aula 4 — Interfaces, APIs e padrões reais de integração](Semana%201%20-%20Aula%204/)
+- [Mentoria - Aula 1 — Painel Web: RPC e backend Python](Mentoria%20-%20Aula%201/)
+- [Mentoria - Aula 2 — Do Estado ao Fluxo](Mentoria%20-%20Aula%202/)
+- [Mentoria - Aula 3 — Do Fluxo à Ação](Mentoria%20-%20Aula%203/)
+
+## Materiais complementares
+
+- [Cronograma Turma A](cronogramas/turma-a.pdf)
+- [Cronograma Turma B](cronogramas/turma-b.pdf)
+- [Guia do hackathon](hackathon/guia.pdf)
+- [Descrição Turma A](hackathon/descricao-turma-a.pdf)
+- [Descrição Turma B](hackathon/descricao-turma-b.pdf)
+
+---
+
 ## 🏆 Vencedores do Hackathon
 
 ### Turma A — CoreCraft Labs multiNode
@@ -87,25 +107,6 @@ As descrições sintetizam as propostas dos projetos, que foram desenvolvidos em
 
 ---
 
-## 📚 Materiais do programa
-
-Materiais técnicos e exemplos de código utilizados durante as aulas e mentorias.
-
-### Aulas
-
-| Aula | Material |
-| --- | --- |
-| Semana 1 — Aula 2 | [Acessar](./Semana%201%20-%20Aula%202) |
-| Semana 1 — Aula 3 | [Acessar](./Semana%201%20-%20Aula%203) |
-| Semana 1 — Aula 4 | [Acessar](./Semana%201%20-%20Aula%204) |
-
-### Mentorias
-
-| Mentoria | Material |
-| --- | --- |
-| Mentoria 1 | [Acessar](./Mentoria%20-%20Aula%201) |
-| Mentoria 2 | [Acessar](./Mentoria%20-%20Aula%202) |
-| Mentoria 3 | [Acessar](./Mentoria%20-%20Aula%203) |
 
 ---
 

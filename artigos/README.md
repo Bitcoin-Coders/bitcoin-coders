@@ -677,3 +677,24 @@ Os artigos incluem:
 ---
 
 © 2026 Bitcoin Coders — artigos técnicos open source sobre Bitcoin.
+
+## Artigos dos cursos e programas
+
+
+### Lightning para Desenvolvedores
+
+- [O problema que Lightning resolve](../cursos/lightning-para-desenvolvedores/aula-01/artigo.md)
+- [Aula 02 - A arquitetura da Lightning Network](../cursos/lightning-para-desenvolvedores/aula-02/artigo.md)
+- [Aula 03 - Roteamento](../cursos/lightning-para-desenvolvedores/aula-03/artigo.md)
+- [Estado dos canais](../cursos/lightning-para-desenvolvedores/aula-04/artigo.md)
+- [Revogação, penalidades e segurança do estado](../cursos/lightning-para-desenvolvedores/aula-05/artigo.md)
+
+### CoreCraft
+
+- [Mentoria Prática 01 — Painel Web (RPC → Backend Python → Frontend)](../programas/corecraft/Mentoria%20-%20Aula%201/artigo.md)
+- [Mentoria Prática 02 — Do Estado ao Fluxo: Integrando Bitcoin Core com RPC, ZMQ e VPS](../programas/corecraft/Mentoria%20-%20Aula%202/artigo.md)
+- [Mentoria Prática 03 — Do Fluxo à Ação](../programas/corecraft/Mentoria%20-%20Aula%203/artigo.md)
+- [Rodar um Node Bitcoin: soberania, infraestrutura e primeiras integrações práticas](../programas/corecraft/Semana%201%20-%20Aula%201/artigo.md)
+- [O Bitcoin Core como State Machine e API de Projeções](../programas/corecraft/Semana%201%20-%20Aula%202/artigo.md)
+- [Mempool, políticas e comportamento do node](../programas/corecraft/Semana%201%20-%20Aula%203/artigo.md)
+- [Interfaces, APIs e padrões reais de integração com Bitcoin Core](../programas/corecraft/Semana%201%20-%20Aula%204/artigo.md)

@@ -170,7 +170,7 @@ A imagem abaixo mostra isso visualmente:
 
 ---
 
-![Artigo18-img1.png](./assets/Artigo18-img1.png)
+![Artigo18-img1.png](../assets/Artigo18-img1.png)
 
 **Por que isso é tão poderoso?**
 

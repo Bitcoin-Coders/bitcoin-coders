@@ -34,6 +34,15 @@ A formação culminou em um hackathon, no qual os participantes desenvolveram e 
 
 ---
 
+## Acervo de aulas
+
+- [Módulo 01 — Fundamentos para Builders](modulo-01/)
+- [Módulo 02 — Construindo com IA](modulo-02/)
+- [Módulo 03 — Hackathon Bitcoin](modulo-03/)
+- [Avisos iniciais](avisos-iniciais.pdf)
+
+---
+
 ## 🏆 Vencedor do Hackathon
 
 ### BitDoctor
